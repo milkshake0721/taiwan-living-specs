@@ -35,7 +35,7 @@
 ### 4. 寢具、窗簾、畸零收納與人體工學
 | 工具名稱 | 解決什麼痛點 | 線上直接開啟 |
 | :--- | :--- | :--- |
-| **台規 vs IKEA 床墊相容檢查器** | 避免錯買 3.5 / 5 / 6 尺床包配 IKEA 150×200 / 180×200 歐規床墊 | [開啟試算](https://living.getthebestforyou.com/zh-tw/tools/taiwan-bed-size-checker/) |
+| **台規 vs IKEA / 無印良品床墊相容檢查器** | 避免錯買台規 3.5 / 5 / 6 尺、IKEA 歐規 (200cm) 與 MUJI 日規 S/SD/D/Q 床包 | [開啟試算](https://living.getthebestforyou.com/zh-tw/tools/taiwan-bed-size-checker/) |
 | **窗簾打摺倍率 ＆ 防小黑蚊紗網試算機** | 算對 1.0x / 1.5x / 2.0x 窗簾總布寬與 24–32 目加密細網尺寸 | [開啟試算](https://living.getthebestforyou.com/zh-tw/tools/curtain-window-screen-calculator/) |
 | **畸零隙縫與伸縮桿淨空計算機** | 扣除 1.5–2cm 踢腳板厚度並檢核 32mm 頂天立地伸縮桿跨距承重 | [開啟試算](https://living.getthebestforyou.com/zh-tw/tools/gap-storage-clearance-calculator/) |
 | **居家書桌人體工學與椅輪檢查器** | 依身高算最適桌高＋IKEA 10mm vs 通用 11mm 椅輪插桿與桌板夾具防壓塌 | [開啟試算](https://living.getthebestforyou.com/zh-tw/tools/wfh-ergo-desk-checker/) |
